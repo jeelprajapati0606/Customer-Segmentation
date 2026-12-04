@@ -17,9 +17,8 @@
 <!-- ═══════════════════════════ BUTTONS ═══════════════════════════ -->
 <p align="center">
   <a href="https://github.com/jeelprajapati0606/Customer-Segmentation/blob/main/PR1/UL_PR1.ipynb"><img src="https://img.shields.io/badge/%F0%9F%93%93%20JUPYTER%20NOTEBOOK-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/></a>
-  <a href="Mall_Customers.csv"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20DATASET-0078D4?style=for-the-badge&logo=databricks&logoColor=white" alt="Dataset"/></a>
-  <a href="docs/Project_Question.pdf"><img src="https://img.shields.io/badge/%E2%9D%93%20PROJECT%20QUESTION-ff5c8a?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Project Question"/></a>
-  <a href="docs/Theory.pdf"><img src="https://img.shields.io/badge/%F0%9F%93%9A%20THEORY%20PDF-B388FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Theory PDF"/></a>
+  <a href="https://github.com/jeelprajapati0606/Customer-Segmentation/blob/main/PR1/Mall_Customers.csv"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20DATASET-0078D4?style=for-the-badge&logo=databricks&logoColor=white" alt="Dataset"/></a>
+  <a href="https://docs.google.com/document/d/1luqD_rFGgFXRO8yfW5auxf-eEQlYZH8TprG2vF5ygTY/edit?tab=t.0"><img src="https://img.shields.io/badge/%E2%9D%93%20PROJECT%20QUESTION-ff5c8a?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Project Question"/></a>
   <a href="https://youtu.be/YOUR_VIDEO_ID"><img src="https://img.shields.io/badge/%E2%96%B6%20EXPLANATION%20VIDEO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Explanation Video"/></a>
 </p>
 
@@ -29,7 +28,7 @@
   </a>
 </p>
 
-> **Note:** buttons 3, 4 and 5 and the Colab badge use placeholders. Put your PDFs in a `docs/` folder and replace `YOUR_VIDEO_ID` / `YOUR_USERNAME` with your own values.
+
 
 ---
 
