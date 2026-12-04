@@ -19,14 +19,10 @@
   <a href="https://github.com/jeelprajapati0606/Customer-Segmentation/blob/main/PR1/UL_PR1.ipynb"><img src="https://img.shields.io/badge/%F0%9F%93%93%20JUPYTER%20NOTEBOOK-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/></a>
   <a href="https://github.com/jeelprajapati0606/Customer-Segmentation/blob/main/PR1/Mall_Customers.csv"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20DATASET-0078D4?style=for-the-badge&logo=databricks&logoColor=white" alt="Dataset"/></a>
   <a href="https://docs.google.com/document/d/1luqD_rFGgFXRO8yfW5auxf-eEQlYZH8TprG2vF5ygTY/edit?tab=t.0"><img src="https://img.shields.io/badge/%E2%9D%93%20PROJECT%20QUESTION-ff5c8a?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Project Question"/></a>
-  <a href="https://youtu.be/YOUR_VIDEO_ID"><img src="https://img.shields.io/badge/%E2%96%B6%20EXPLANATION%20VIDEO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Explanation Video"/></a>
+  <a href="https://www.dropbox.com/scl/fi/qk0czbu0xpq35wpa7qhhi/customer-segment.mp4?rlkey=jle8zkww1zh4uy7bcivcwkyoo&st=j9f6mpva&dl=0"><img src="https://img.shields.io/badge/%E2%96%B6%20EXPLANATION%20VIDEO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Explanation Video"/></a>
 </p>
 
-<p align="center">
-  <a href="https://colab.research.google.com/github/YOUR_USERNAME/Mall-Customer-Segmentation/blob/main/UL_PR1.ipynb">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
-  </a>
-</p>
+
 
 
 
