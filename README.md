@@ -16,7 +16,7 @@
 
 <!-- ═══════════════════════════ BUTTONS ═══════════════════════════ -->
 <p align="center">
-  <a href="UL_PR1.ipynb"><img src="https://img.shields.io/badge/%F0%9F%93%93%20JUPYTER%20NOTEBOOK-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/></a>
+  <a href="https://github.com/jeelprajapati0606/Customer-Segmentation/blob/main/PR1/UL_PR1.ipynb"><img src="https://img.shields.io/badge/%F0%9F%93%93%20JUPYTER%20NOTEBOOK-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/></a>
   <a href="Mall_Customers.csv"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20DATASET-0078D4?style=for-the-badge&logo=databricks&logoColor=white" alt="Dataset"/></a>
   <a href="docs/Project_Question.pdf"><img src="https://img.shields.io/badge/%E2%9D%93%20PROJECT%20QUESTION-ff5c8a?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Project Question"/></a>
   <a href="docs/Theory.pdf"><img src="https://img.shields.io/badge/%F0%9F%93%9A%20THEORY%20PDF-B388FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Theory PDF"/></a>
